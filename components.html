@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CA2 Submission Notes | Allen Antony</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <main class="container py-5" style="max-width: 960px;">
+    <h1>Data Visualisation CA2: Submission Notes</h1>
+    <p class="lead">Allen Antony · X00209978</p>
+
+    <div class="alert alert-success">
+      <strong>Hosted website:</strong>
+      <a href="PASTE-YOUR-GITHUB-PAGES-URL">PASTE-YOUR-GITHUB-PAGES-URL</a>
+    </div>
+
+    <h2 class="mt-5">1. Bootstrap components</h2>
+    <table class="table table-striped">
+      <thead><tr><th>Component</th><th>Where</th><th>UX reason</th></tr></thead>
+      <tbody>
+        <tr><td>Navbar + Collapse</td><td>Top of page</td><td>Fixed navigation; collapses to a hamburger on small screens</td></tr>
+        <tr><td>Scrollspy</td><td>Nav links</td><td>Highlights the current section (visibility of system status)</td></tr>
+        <tr><td>Grid (row, col-*, row-cols-*, order-*)</td><td>All sections</td><td>Responsive layout for mobile, tablet and desktop</td></tr>
+        <tr><td>Buttons</td><td>Hero, projects, form</td><td>One coral primary action per area (focal point)</td></tr>
+        <tr><td>Modal</td><td>"Quick contact" in hero</td><td>Contact details without leaving the page; closes with X, Esc or a click outside (user control)</td></tr>
+        <tr><td>Cards</td><td>Projects, education, experience, certifications, hobbies, form</td><td>Same container for similar content (similarity, common region)</td></tr>
+        <tr><td>Accordion</td><td>Education grades</td><td>One year open at a time (progressive disclosure)</td></tr>
+        <tr><td>Tables (table-hover, table-responsive)</td><td>Grades</td><td>Row highlight aids reading; scrolls on small screens</td></tr>
+        <tr><td>Nav pills (tabs)</td><td>Skills</td><td>Skills grouped by category instead of one long list</td></tr>
+        <tr><td>Tooltips</td><td>Skill chips</td><td>Shows where each skill was used, on hover or keyboard focus</td></tr>
+        <tr><td>Badges</td><td>Technologies, dates</td><td>Consistent, quick-to-scan labels</td></tr>
+        <tr><td>List group</td><td>Achievements</td><td>Clear stacked list of related items</td></tr>
+        <tr><td>Forms: floating labels, validation states</td><td>Contact form</td><td>Labels stay visible (recognition over recall); errors shown at the field</td></tr>
+        <tr><td>Input group</td><td>Email box in modal</td><td>Icon, email and Copy button grouped together</td></tr>
+        <tr><td>Bootstrap Icons</td><td>Throughout</td><td>Recognisable visual cues next to text</td></tr>
+        <tr><td>Utilities (spacing, flex, text, display)</td><td>Throughout</td><td>Consistent spacing and alignment</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="mt-5">2. Custom JavaScript features</h2>
+    <ol>
+      <li class="mb-2"><strong>Dynamic project gallery with filters (dynamic content).</strong>
+        Project cards are generated from a JavaScript array of objects using <code>map()</code> and template literals.
+        Filter buttons (year / AI-ML / Web) use <code>filter()</code> to rebuild the grid, with a live "Showing X of Y" count.</li>
+      <li class="mb-2"><strong>Contact form validation.</strong>
+        Fields are checked when the user leaves them and again on submit. Errors appear next to the field,
+        focus moves to the first problem, and a live character counter warns near the 500 limit.
+        A valid form opens the visitor's email app with the message filled in.</li>
+      <li class="mb-2"><strong>Copy email to clipboard</strong> in the contact modal, with "Copied!" feedback.</li>
+      <li class="mb-2"><strong>Mobile menu auto-close</strong> after a nav link is tapped.</li>
+      <li class="mb-2">Tooltip initialisation for skill chips.</li>
+    </ol>
+
+    <h2 class="mt-5">3. UX principles applied</h2>
+    <ul>
+      <li><strong>Focal point:</strong> coral is used only for primary actions.</li>
+      <li><strong>Similarity:</strong> identical cards, badges and headings for similar content.</li>
+      <li><strong>Proximity / common region:</strong> related items grouped; generous space between sections.</li>
+      <li><strong>Continuity:</strong> timeline line in Experience; badges aligned at the bottom of each card.</li>
+      <li><strong>Figure/ground:</strong> alternating section backgrounds and card shadows.</li>
+      <li><strong>Nielsen #1 Visibility of status:</strong> scrollspy, active filter, project count, "Copied!", character counter.</li>
+      <li><strong>Nielsen #3 User control:</strong> modal closes several ways; "All" resets the filter.</li>
+      <li><strong>Nielsen #5 / #9 Errors:</strong> inline validation with messages explaining how to fix.</li>
+      <li><strong>Nielsen #8 Minimalist design:</strong> limited palette and two fonts; detail hidden in accordion and tabs.</li>
+      <li><strong>Accessibility (WCAG):</strong> alt text, semantic HTML, aria labels, keyboard-reachable tooltips, AA colour contrast.</li>
+      <li><strong>Responsive:</strong> tested at 375px, 768px and 1440px.</li>
+    </ul>
+  </main>
+</body>
+</html>

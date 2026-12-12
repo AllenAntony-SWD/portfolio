@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Allen Antony | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Google Fonts: Space Grotesk for headings, Inter for body text -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-root-margin="0px 0px -40%" tabindex="0">
+
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top bg-body shadow-sm">
+    <div class="container">
+
+      <a class="navbar-brand fw-bold" href="#home">Allen Antony</a>
+
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navLinks"
+              aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hobbies">Interests</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <main>
+    <header id="home" class="hero d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center g-4">
+
+          <!-- TEXT COLUMN -->
+          <div class="col-lg-7 order-2 order-lg-1 text-center text-lg-start">
+            <p class="eyebrow mb-2">Final-year Computing student &middot; TU Dublin</p>
+            <h1 class="display-4 fw-bold">Hi, I'm Allen Antony</h1>
+            <p class="lead text-body-secondary">
+              Computing student in Machine Learning and AI. 
+            </p>
+            <p class="lead text-body-secondary"> 
+              Former Software Engineering Intern at <strong>IBM Ireland</strong>, where I worked in a team
+              building a multi-agent AI system for IBM MQ SaaS incident response.
+            </p>
+
+            <!-- Primary action: coral, filled -->
+            <a href="#projects" class="btn btn-accent btn-lg me-2 mb-2">View my projects</a>
+
+            <!-- Secondary action: outline. REQUIRED by the brief: opens a modal -->
+            <button type="button" class="btn btn-outline-dark btn-lg mb-2"
+                    data-bs-toggle="modal" data-bs-target="#contactModal">
+              <i class="bi bi-person-lines-fill"></i> Quick contact
+            </button>
+
+            <p class="mt-3 text-body-secondary small">
+              <i class="bi bi-geo-alt"></i> Dublin, Ireland &nbsp;&middot;&nbsp;
+              <i class="bi bi-briefcase"></i> Open to graduate roles
+            </p>
+          </div>
+
+          <!-- PHOTO COLUMN -->
+          <div class="col-lg-5 order-1 order-lg-2 text-center">
+            <img src="images\WhatsApp Image 2026-12-12 at 20.02.31.jpeg" class="hero-photo rounded-circle" alt="Photo of Allen Antony">
+          </div>
+
+        </div>
+      </div>
+    </header>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About me</h2>
+
+        <div class="row g-4">
+          <!-- LEFT: your story (7 of 12 columns) -->
+          <div class="col-lg-7">
+            <p class="fs-5">
+              I'm a final-year Computing student at TU Dublin focused on machine learning and AI.
+              What interests me most is taking AI/ML beyond the notebook and applying it to real-world problems.
+            </p>
+            <p>
+              During my six-month placement at IBM Ireland, I worked in a team building a multi-agent AI system
+              that automates incident response for IBM MQ SaaS, from the state machine that coordinates the agents
+              to the knowledge layer that lets them search runbooks.
+            </p>
+            <p>
+              I'm now looking for a graduate role where I can keep building practical AI systems that solve real problems.
+            </p>
+          </div>
+
+          <!-- RIGHT: three quick facts (5 of 12 columns) -->
+          <div class="col-lg-5">
+            <div class="fact-card mb-3">
+              <i class="bi bi-building"></i>
+              <div><small>Placement</small><strong>IBM Ireland, Jan–Jul 2026</strong></div>
+            </div>
+            <div class="fact-card mb-3">
+              <i class="bi bi-lightbulb"></i>
+              <div><small>Main interest</small><strong>Applying AI/ML to real-world problems</strong></div>
+            </div>
+            <div class="fact-card">
+              <i class="bi bi-mortarboard"></i>
+              <div><small>Graduating</small><strong>2027, TU Dublin</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+
+        <!-- Degree summary card -->
+        <div class="card shadow-sm mb-4">
+          <div class="card-body d-flex align-items-center gap-3">
+            <i class="bi bi-mortarboard-fill edu-icon"></i>
+            <div>
+              <h3 class="h5 mb-1">BSc (Hons) Computing with Machine Learning/AI (Level 8) — TU Dublin</h3>
+              <p class="text-body-secondary mb-0">Sep 2023 – 2027 (expected) · includes a six-month placement at IBM Ireland</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="small text-body-secondary">Select a year to see modules and grades.</p>
+
+        <!-- ACCORDION: one item per year -->
+        <div class="accordion" id="gradesAccordion">
+
+          <!--  YEAR 4 (open by default)  -->
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button"
+                      data-bs-toggle="collapse" data-bs-target="#year4"
+                      aria-expanded="true" aria-controls="year4">
+                Year 4 (2026/27)
+              </button>
+            </h3>
+            <div id="year4" class="accordion-collapse collapse show" data-bs-parent="#gradesAccordion">
+              <div class="accordion-body p-0">
+                <div class="table-responsive">
+                  <table class="table table-hover mb-0">
+                    <thead>
+                      <tr><th scope="col">Module</th><th scope="col" class="text-end">Grade</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>Data Visualisation – UX</td><td class="text-end">In progress</td></tr>
+                      <tr><td>Deep Learning and MLOps</td><td class="text-end">In progress</td></tr>
+                      <tr><td>Language Models and NLP</td><td class="text-end">In progress</td></tr>
+                      <tr><td>Enterprise Performance Architecture</td><td class="text-end">In progress</td></tr>
+                      <tr><td>Ethics &amp; IT/Data Governance</td><td class="text-end">In progress</td></tr>
+                      <tr><td>Final-Year Project</td><td class="text-end">In progress</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button"
+                      data-bs-toggle="collapse" data-bs-target="#year3"
+                      aria-expanded="false" aria-controls="year3">
+                Year 3 (2025/26)
+              </button>
+            </h3>
+            <div id="year3" class="accordion-collapse collapse" data-bs-parent="#gradesAccordion">
+              <div class="accordion-body p-0">
+                <div class="table-responsive">
+                  <table class="table table-hover mb-0">
+                    <thead>
+                      <tr><th scope="col">Module</th><th scope="col" class="text-end">Grade</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>Operating Systems</td><td class="text-end">A</td></tr>
+                      <tr><td>Digital Transformation</td><td class="text-end">A</td></tr>
+                      <tr><td>Big Data Technologies</td><td class="text-end">B</td></tr>
+                      <tr><td>AI: Theory to Practice</td><td class="text-end">B</td></tr>
+                      <tr><td>Server-side Web Development</td><td class="text-end">C</td></tr>
+                      <tr><td>Experiential Learning – IBM placement (Jan–Jul 2026)</td><td class="text-end">Pass</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button"
+                      data-bs-toggle="collapse" data-bs-target="#year2"
+                      aria-expanded="false" aria-controls="year2">
+                Year 2 (2024/25)
+              </button>
+            </h3>
+            <div id="year2" class="accordion-collapse collapse" data-bs-parent="#gradesAccordion">
+              <div class="accordion-body p-0">
+                <div class="table-responsive">
+                  <table class="table table-hover mb-0">
+                    <thead>
+                      <tr><th scope="col">Module</th><th scope="col" class="text-end">Grade</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>Overall GPA</strong></td><td class="text-end"><strong>3.54</strong></td></tr>
+                      <tr><td>Routing &amp; Switching Essentials</td><td class="text-end">A</td></tr>
+                      <tr><td>Software Development 4</td><td class="text-end">A</td></tr>
+                      <tr><td>Software Quality Assurance &amp; Testing</td><td class="text-end">A</td></tr>
+                      <tr><td>Discrete Mathematics 2</td><td class="text-end">A</td></tr>
+                      <tr><td>Information Security</td><td class="text-end">B+</td></tr>
+                      <tr><td>Software Development 3</td><td class="text-end">B+</td></tr>
+                      <tr><td>Database Admin &amp; Analysis</td><td class="text-end">B+</td></tr>
+                      <tr><td>Network Fundamentals</td><td class="text-end">B+</td></tr>
+                      <tr><td>Client-Side Web Development</td><td class="text-end">B+</td></tr>
+                      <tr><td>Management Science</td><td class="text-end">B</td></tr>
+                      <tr><td>Advanced Database Technologies</td><td class="text-end">B</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button"
+                      data-bs-toggle="collapse" data-bs-target="#year1"
+                      aria-expanded="false" aria-controls="year1">
+                Year 1 (2023/24)
+              </button>
+            </h3>
+            <div id="year1" class="accordion-collapse collapse" data-bs-parent="#gradesAccordion">
+              <div class="accordion-body p-0">
+                <div class="table-responsive">
+                  <table class="table table-hover mb-0">
+                    <thead>
+                      <tr><th scope="col">Module</th><th scope="col" class="text-end">Grade</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td><strong>Overall GPA</strong></td><td class="text-end"><strong>3.67</strong></td></tr>
+                      <tr><td>Software Development 1</td><td class="text-end">A</td></tr>
+                      <tr><td>Software Development 2</td><td class="text-end">A</td></tr>
+                      <tr><td>Systems Analysis</td><td class="text-end">A</td></tr>
+                      <tr><td>Statistics</td><td class="text-end">A</td></tr>
+                      <tr><td>Database Fundamentals</td><td class="text-end">A</td></tr>
+                      <tr><td>Operating System Fundamentals</td><td class="text-end">A</td></tr>
+                      <tr><td>Computer Architecture</td><td class="text-end">A</td></tr>
+                      <tr><td>Visual Design &amp; User Experience</td><td class="text-end">A</td></tr>
+                      <tr><td>Social Media Communications</td><td class="text-end">B+</td></tr>
+                      <tr><td>Discrete Mathematics</td><td class="text-end">B+</td></tr>
+                      <tr><td>Critical Skills Development</td><td class="text-end">B</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <h2 class="section-title">Work experience</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="card shadow-sm">
+              <div class="card-body">
+
+                <div class="d-flex flex-wrap justify-content-between gap-2 mb-2">
+                  <div>
+                    <h3 class="h5 mb-0">Software Engineering Intern</h3>
+                    <p class="company mb-0">IBM Ireland · Damastown, Mulhuddart</p>
+                  </div>
+                  <span class="badge date-badge align-self-start">Jan – Jul 2026</span>
+                </div>
+
+                <p>
+                  Intern software engineer in the IBM MQ department, working on <strong>MQ SaaS AI Operations</strong>:
+                  a multi-agent AI system that automates incident response for IBM MQ SaaS. The team grew from 2 to 5 interns,
+                  working in two-week Agile sprints with code review and CI/CD on every pull request.
+                </p>
+
+                <h4 class="h6 text-uppercase text-body-secondary small">My contributions</h4>
+                <ul>
+                  <li>Designed the incident <strong>state machine</strong> and orchestrator transition validation</li>
+                  <li>Built the <strong>knowledge layer</strong>: Milvus vector database and document ingestion for runbook search (RAG)</li>
+                  <li>Worked on the <strong>evidence agent</strong>, collecting metrics and cluster state with Prometheus (PromQL) and Kubernetes</li>
+                  <li>Implemented <strong>QRadar security and compliance controls</strong>, delivered as a series of reviewed pull requests</li>
+                  <li>Built a <strong>knowledge-capture flow</strong> that drafts articles from resolved incidents and routes them for human approval</li>
+                  <li>Extended the Bob AI coding assistant with custom operational modes and MCP tools</li>
+                </ul>
+
+                <!-- skills as badge -->
+                <span class="badge tech-badge">Python</span>
+                <span class="badge tech-badge">Prometheus</span>
+                <span class="badge tech-badge">Milvus</span>
+                <span class="badge tech-badge">Kubernetes</span>
+                <span class="badge tech-badge">pytest</span>
+                <span class="badge tech-badge">Podman</span>
+                <span class="badge tech-badge">Bob</span>
+                <span class="badge tech-badge">MCP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <!-- Filter buttons: data-filter tells the JS which projects to show -->
+        <div class="d-flex flex-wrap gap-2 mb-3" id="projectFilters" role="group" aria-label="Filter projects">
+          <button type="button" class="btn btn-filter active" data-filter="all">All</button>
+          <button type="button" class="btn btn-filter" data-filter="Year 4">4th year</button>
+          <button type="button" class="btn btn-filter" data-filter="Year 3">3rd year</button>
+          <button type="button" class="btn btn-filter" data-filter="Year 2">2nd year</button>
+          <button type="button" class="btn btn-filter" data-filter="AI/ML">AI / ML</button>
+          <button type="button" class="btn btn-filter" data-filter="Web">Web</button>
+        </div>
+
+        <!-- JS writes "Showing X of Y projects" here. aria-live makes screen readers announce it -->
+        <p id="projectCount" class="small text-body-secondary" aria-live="polite"></p>
+
+        <!-- JavaScript fills this with cards -->
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills &amp; achievements</h2>
+
+        <div class="row g-4">
+
+          <!--  LEFT: skills in tabs  -->
+          <div class="col-lg-7">
+            <h3 class="h5 mb-3">Technical skills</h3>
+
+            <!-- The tab buttons -->
+            <ul class="nav nav-pills skill-tabs mb-3" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#langs"
+                        type="button" role="tab" aria-controls="langs" aria-selected="true">Languages</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#ai"
+                        type="button" role="tab" aria-controls="ai" aria-selected="false">AI / ML</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#cloud"
+                        type="button" role="tab" aria-controls="cloud" aria-selected="false">Cloud &amp; DevOps</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" data-bs-toggle="pill" data-bs-target="#web"
+                        type="button" role="tab" aria-controls="web" aria-selected="false">Web</button>
+              </li>
+            </ul>
+
+            <!-- The panels, only the active one shows -->
+            <div class="tab-content">
+              <div class="tab-pane fade show active" id="langs" role="tabpanel">
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="IBM placement · Coursework">Python</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="Coursework">JavaScript</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="Coursework">Java</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="Coursework · Hackathon">SQL</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="Coursework">Bash</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="Coursework">HTML &amp; CSS</span>
+              </div>
+
+              <div class="tab-pane fade" id="ai" role="tabpanel">
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="IBM placement">Multi-agent systems</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="IBM placement">RAG &amp; vector search (Milvus)</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="IBM placement">IBM watsonx.ai</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="Coursework">Neural networks / CNNs</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="Coursework">NLTK</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="Coursework">Jupyter</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="IBM placement">MCP</span>
+              </div>
+
+              <div class="tab-pane fade" id="cloud" role="tabpanel">
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="IBM placement">Kubernetes / kubectl</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="IBM placement">Prometheus / PromQL</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="IBM placement">Docker</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="IBM placement">Podman</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="IBM placement">pytest</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="IBM placement · Coursework">Git &amp; pull requests</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="Coursework">Linux</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="Coursework">Google Cloud</span>
+              </div>
+
+              <div class="tab-pane fade" id="web" role="tabpanel">
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="Coursework">Django</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="Coursework">Bootstrap 5</span>
+                <span class="skill-chip" tabindex="0" data-bs-toggle="tooltip" title="Coursework">Responsive design</span>
+              </div>
+            </div>
+
+            <p class="small text-body-secondary mt-2 mb-0">
+              <i class="bi bi-hand-index"></i> Hover over or tab to a skill to see where I used it (IBM placement or coursework).
+            </p>
+          </div>
+
+          <!--  RIGHT: achievements  -->
+          <div class="col-lg-5">
+            <h3 class="h5 mb-3">Achievements</h3>
+            <ul class="list-group achievement-list mb-4">
+              <li class="list-group-item d-flex gap-3">
+                <i class="bi bi-award"></i>
+                <div><strong>IBM Internship Program Certificate</strong><br>
+                  <span class="small text-body-secondary">IBM, Aug 2026 · Six-month placement, Jan–Jul 2026</span></div>
+              </li>
+              <li class="list-group-item d-flex gap-3">
+                <i class="bi bi-trophy"></i>
+                <div><strong>RAD Hackathon, TU Dublin (2024)</strong><br>
+                </div>
+              </li>
+            </ul>
+        </div>
+      </div>
+              <!--  Certifications  -->
+        <h3 class="h5 mt-5 mb-3">Certifications</h3>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+          <div class="col">
+            <a href="https://www.credly.com/badges/17a9ee93-08f2-48a8-9dca-7213d418f2f1" target="_blank" rel="noopener" class="card h-100 cert-card">
+              <div class="card-body d-flex gap-3 align-items-start">
+                <i class="bi bi-patch-check-fill"></i>
+                <div><strong>IBM MQ Developer Essentials</strong><br><small class="text-body-secondary">IBM · Jan 2026</small></div>
+              </div>
+            </a>
+          </div>
+          <div class="col">
+            <a href="https://www.credly.com/badges/5d0cffae-c8db-4b64-8649-212f1f454497" target="_blank" rel="noopener" class="card h-100 cert-card">
+              <div class="card-body d-flex gap-3 align-items-start">
+                <i class="bi bi-patch-check-fill"></i>
+                <div><strong>Trustworthy AI and AI Ethics</strong><br><small class="text-body-secondary">IBM · Mar 2026</small></div>
+              </div>
+            </a>
+          </div>
+          <div class="col">
+            <a href="https://ude.my/UC-5ab8e43b-946f-4267-adc4-601b2648bfba" target="_blank" rel="noopener" class="card h-100 cert-card">
+              <div class="card-body d-flex gap-3 align-items-start">
+                <i class="bi bi-patch-check-fill"></i>
+                <div><strong>Build Autonomous AI Agents From Scratch With Python</strong><br><small class="text-body-secondary">Udemy · Aug 2026</small></div>
+              </div>
+            </a>
+          </div>
+          <div class="col">
+            <a href="https://ude.my/UC-ee40ffe1-3639-4839-844d-6b6936acf1a1" target="_blank" rel="noopener" class="card h-100 cert-card">
+              <div class="card-body d-flex gap-3 align-items-start">
+                <i class="bi bi-patch-check-fill"></i>
+                <div><strong>The DevOps Essentials – The Handbook</strong><br><small class="text-body-secondary">Udemy · May 2026</small></div>
+              </div>
+            </a>
+          </div>
+          <div class="col">
+            <a href="https://ude.my/UC-a0f3b34f-34de-43b4-81c1-ea03e0b5e89a" target="_blank" rel="noopener" class="card h-100 cert-card">
+              <div class="card-body d-flex gap-3 align-items-start">
+                <i class="bi bi-patch-check-fill"></i>
+                <div><strong>Clean Code</strong><br><small class="text-body-secondary">Udemy · May 2026</small></div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <p class="small text-body-secondary mt-2 mb-0"><i class="bi bi-box-arrow-up-right"></i> Click a certificate to verify it.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Contact me</h2>
+
+        <div class="row g-4">
+
+          <!-- LEFT: details -->
+          <div class="col-lg-5">
+            <p class="fs-5">I'm looking for graduate software engineering roles starting in 2027.
+              The quickest way to reach me is email.</p>
+
+            <ul class="list-unstyled contact-list">
+              <li><i class="bi bi-envelope"></i>
+                <div><small>Email</small><a href="mailto:allenantony200@gmail.com">allenantony200@gmail.com</a></div></li>
+              <li><i class="bi bi-linkedin"></i>
+                <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/allen-antony-60115642b/" target="_blank" rel="noopener">LinkedIn profile</a></div></li>
+              <li><i class="bi bi-github"></i>
+                <div><small>GitHub</small><a href="https://github.com/AllenAntony-SWD" target="_blank" rel="noopener">GitHub profile</a></div></li>
+              <li><i class="bi bi-geo-alt"></i>
+                <div><small>Location</small>Dublin, Ireland</div></li>
+            </ul>
+          </div>
+
+          <!-- RIGHT: form (validation is added in Lesson 13) -->
+          <div class="col-lg-7">
+            <form id="contactForm" class="card shadow-sm" novalidate>
+              <div class="card-body p-4">
+                <div class="row g-3">
+
+                  <div class="col-md-6">
+                    <div class="form-floating">
+                      <input type="text" class="form-control" id="cfName" placeholder="Your name"
+                             required minlength="2" autocomplete="name">
+                      <label for="cfName">Your name</label>
+                      <div class="invalid-feedback">Please enter your name.</div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="form-floating">
+                      <input type="email" class="form-control" id="cfEmail" placeholder="you@company.com"
+                             required autocomplete="email">
+                      <label for="cfEmail">Your email</label>
+                      <div class="invalid-feedback">Please enter a valid email, e.g. name@company.com.</div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-floating">
+                      <textarea class="form-control" id="cfMessage" placeholder="Message"
+                                style="height: 150px" required minlength="20" maxlength="500"></textarea>
+                      <label for="cfMessage">Message</label>
+                      <div class="invalid-feedback">Please write at least 20 characters.</div>
+                    </div>
+                  </div>
+
+                  <div class="col-12 d-flex justify-content-between align-items-center">
+                    <button type="submit" class="btn btn-accent px-4">
+                      <i class="bi bi-send me-1"></i> Send message
+                    </button>
+                    <small id="charCount" class="text-body-secondary">0 / 500</small>
+                  </div>
+
+                </div>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="hobbies" class="section">
+      <div class="container">
+        <h2 class="section-title">Hobbies &amp; interests</h2>
+
+        <!-- Two interests, so 2 columns on tablet and up -->
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <div class="col">
+            <div class="card h-100 shadow-sm hobby-card"><div class="card-body">
+              <div class="hobby-icon"><i class="bi bi-controller"></i></div>
+              <h3 class="h5">Gaming</h3>
+              <p class="mb-0">I play games on PC and keep up with new hardware, especially graphics cards and gaming laptops.</p>
+            </div></div>
+          </div>
+          <div class="col">
+            <div class="card h-100 shadow-sm hobby-card"><div class="card-body">
+              <div class="hobby-icon"><i class="bi bi-tv"></i></div>
+              <h3 class="h5">TV &amp; series</h3>
+              <p class="mb-0">I like to unwind with TV series and films.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 border-top text-center text-body-secondary">
+    &copy; 2026 Allen Antony
+  </footer>
+ 
+  <!--  Contact modal -->
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="contactModalLabel">
+            <i class="bi bi-person-lines-fill me-2"></i>Get in touch
+          </h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <div class="modal-body">
+          <div class="input-group mb-3">
+            <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+            <input type="text" class="form-control" id="modalEmail" value="allenantony200@gmail.com" readonly aria-label="Email address">
+            <button class="btn btn-outline-secondary" type="button" id="copyBtn">Copy</button>
+          </div>
+          <p class="mb-1"><i class="bi bi-linkedin me-2"></i><a href="https://www.linkedin.com/in/allen-antony-60115642b/" target="_blank" rel="noopener">LinkedIn</a></p>
+          <p class="mb-1"><i class="bi bi-github me-2"></i><a href="https://github.com/AllenAntony-SWD" target="_blank" rel="noopener">GitHub</a></p>
+          <p class="mb-0"><i class="bi bi-geo-alt me-2"></i>Dublin, Ireland</p>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <a href="#contact" class="btn btn-accent" data-bs-dismiss="modal">Write a message</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/myScripts.js"></script>
+</body>
+</html>
