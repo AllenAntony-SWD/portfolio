@@ -10,6 +10,8 @@
   <main class="container py-5" style="max-width: 960px;">
     <h1>Data Visualisation CA2: Submission Notes</h1>
     <p class="lead">Allen Antony · X00209978</p>
+    <p><strong>Intended audience:</strong> recruiters and employers hiring graduate software engineers. The page leads with
+      who I am and my IBM experience, keeps detail one click away, and makes contact possible from the first screen.</p>
 
     <div class="alert alert-success">
       <strong>Hosted website:</strong>
@@ -23,7 +25,7 @@
         <tr><td>Navbar + Collapse</td><td>Top of page</td><td>Fixed navigation; collapses to a hamburger on small screens</td></tr>
         <tr><td>Scrollspy</td><td>Nav links</td><td>Highlights the current section (visibility of system status)</td></tr>
         <tr><td>Grid (row, col-*, row-cols-*, order-*)</td><td>All sections</td><td>Responsive layout for mobile, tablet and desktop</td></tr>
-        <tr><td>Buttons</td><td>Hero, project filters, form</td><td>One coral primary action per area (focal point)</td></tr>
+        <tr><td>Buttons</td><td>Hero, project filters, form</td><td>Coral highlights the primary action in each area (focal point)</td></tr>
         <tr><td>Modal</td><td>"Quick contact" in hero</td><td>Contact details without leaving the page; closes with X, Esc or a click outside (user control)</td></tr>
         <tr><td>Cards</td><td>Projects, education, experience, certifications, hobbies, form</td><td>Same container for similar content (similarity, common region)</td></tr>
         <tr><td>Accordion</td><td>Education grades</td><td>One year open at a time (progressive disclosure)</td></tr>
@@ -50,12 +52,13 @@
         A valid form opens the visitor's email app with the message filled in.</li>
       <li class="mb-2"><strong>Copy email to clipboard</strong> in the contact modal, with "Copied!" feedback.</li>
       <li class="mb-2"><strong>Mobile menu auto-close</strong> after a nav link is tapped.</li>
+      <li class="mb-2"><strong>Modal "Write a message"</strong> closes the modal, scrolls to the form and puts the cursor in the first field.</li>
       <li class="mb-2">Tooltip initialisation for skill chips.</li>
     </ol>
 
     <h2 class="mt-5">3. UX principles applied</h2>
     <ul>
-      <li><strong>Focal point:</strong> coral is used only for primary actions.</li>
+      <li><strong>Focal point:</strong> coral highlights primary actions and the current state (active nav link, timeline dots).</li>
       <li><strong>Similarity:</strong> identical cards, badges and headings for similar content.</li>
       <li><strong>Proximity / common region:</strong> related items grouped; generous space between sections.</li>
       <li><strong>Continuity:</strong> timeline line in Experience; badges aligned at the bottom of each card.</li>
@@ -64,7 +67,7 @@
       <li><strong>Nielsen #3 User control:</strong> modal closes several ways; "All" resets the filter.</li>
       <li><strong>Nielsen #5 / #9 Errors:</strong> inline validation with messages explaining how to fix.</li>
       <li><strong>Nielsen #8 Minimalist design:</strong> limited palette and two fonts; detail hidden in accordion and tabs.</li>
-      <li><strong>Accessibility (WCAG):</strong> alt text, semantic HTML, aria labels, keyboard-reachable tooltips, AA colour contrast.</li>
+      <li><strong>Accessibility (WCAG):</strong> alt text, semantic HTML, aria labels, aria-pressed on filters, keyboard-reachable tooltips, reduced-motion support, and text colours checked to WCAG AA contrast (4.5:1 or higher).</li>
       <li><strong>Responsive:</strong> tested at 375px, 768px and 1440px.</li>
     </ul>
   </main>

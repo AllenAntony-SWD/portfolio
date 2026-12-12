@@ -144,9 +144,8 @@ h1, h2, h3 { color: var(--navy); font-weight: 700; }
   font-weight: 600;
 }
 
-/* Numbered section headings: same style for every section (similarity) */
+/* Section headings: same style for every section (similarity) */
 .section-title { font-size: clamp(1.8rem, 3vw, 2.4rem); margin-bottom: 2rem; }
-.section-title span { font-size: .9rem; color: var(--accent); margin-right: .5rem; vertical-align: middle; }
 
 /* Softer, consistent card look everywhere */
 .card, .list-group-item { border: 1px solid #e3e7ef; border-radius: 14px; }
@@ -178,10 +177,10 @@ h1, h2, h3 { color: var(--navy); font-weight: 700; }
 .achievement-list .list-group-item { padding: 1rem 1.25rem; }
 .achievement-list i { font-size: 1.4rem; color: var(--accent); }
 
-/* Certifications */
-.cert-list .list-group-item { padding: .85rem 1.25rem; margin-bottom: .5rem; border-radius: 14px !important; }
-.cert-list .bi-patch-check-fill { color: var(--teal); font-size: 1.3rem; }
-.cert-list .list-group-item:hover { border-color: var(--teal); }
+/* Certification cards: the whole card is a link */
+.cert-card { text-decoration: none; color: inherit; transition: transform .2s, border-color .2s; }
+.cert-card:hover { transform: translateY(-3px); border-color: var(--teal); color: inherit; }
+.cert-card i { color: var(--teal); font-size: 1.4rem; }
 
 /*  Contact  */
 .contact-list li { display: flex; gap: 1rem; align-items: flex-start; margin-bottom: 1.25rem; }
@@ -199,6 +198,9 @@ h1, h2, h3 { color: var(--navy); font-weight: 700; }
   display: grid; place-items: center; margin-bottom: 1rem;
   background: var(--navy); color: #fff; font-size: 1.4rem;
 }
+.hobby-card { transition: transform .2s ease; }
+.hobby-card:hover { transform: translateY(-4px); }
+
 /* Project filter buttons */
 .btn-filter {
   border: 1px solid #e3e7ef;
@@ -209,7 +211,12 @@ h1, h2, h3 { color: var(--navy); font-weight: 700; }
 }
 .btn-filter:hover { color: var(--navy); border-color: var(--navy); }
 
-/* The selected filter: navy */
+/* The selected filter: navy, so the user can see what's applied (visibility of system status) */
 .btn-filter.active { background: var(--navy); color: #fff; border-color: var(--navy); }
-.hobby-card { transition: transform .2s ease; }
-.hobby-card:hover { transform: translateY(-4px); }
+
+/* Respect visitors who ask their device for less motion (accessibility) */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .project-card, .hobby-card, .cert-card { transition: none; }
+  .project-card:hover, .hobby-card:hover, .cert-card:hover { transform: none; }
+}

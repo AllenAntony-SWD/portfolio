@@ -72,7 +72,7 @@
 
           <!-- PHOTO COLUMN -->
           <div class="col-lg-5 order-1 order-lg-2 text-center">
-            <img src="images\WhatsApp Image 2026-12-12 at 20.02.31.jpeg" class="hero-photo rounded-circle" alt="Photo of Allen Antony">
+            <img src="images/me.jpg" class="hero-photo rounded-circle" alt="Photo of Allen Antony">
           </div>
 
         </div>
@@ -139,7 +139,7 @@
         <!-- ACCORDION: one item per year -->
         <div class="accordion" id="gradesAccordion">
 
-          <!--  YEAR 4 (open by default)  -->
+          <!-- ===== YEAR 4 (open by default) ===== -->
           <div class="accordion-item">
             <h3 class="accordion-header">
               <button class="accordion-button" type="button"
@@ -168,7 +168,8 @@
               </div>
             </div>
           </div>
->
+
+          <!-- ===== YEAR 3 (closed) ===== -->
           <div class="accordion-item">
             <h3 class="accordion-header">
               <button class="accordion-button collapsed" type="button"
@@ -327,12 +328,12 @@
 
         <!-- Filter buttons: data-filter tells the JS which projects to show -->
         <div class="d-flex flex-wrap gap-2 mb-3" id="projectFilters" role="group" aria-label="Filter projects">
-          <button type="button" class="btn btn-filter active" data-filter="all">All</button>
-          <button type="button" class="btn btn-filter" data-filter="Year 4">4th year</button>
-          <button type="button" class="btn btn-filter" data-filter="Year 3">3rd year</button>
-          <button type="button" class="btn btn-filter" data-filter="Year 2">2nd year</button>
-          <button type="button" class="btn btn-filter" data-filter="AI/ML">AI / ML</button>
-          <button type="button" class="btn btn-filter" data-filter="Web">Web</button>
+          <button type="button" class="btn btn-filter active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="btn btn-filter" data-filter="Year 4" aria-pressed="false">4th year</button>
+          <button type="button" class="btn btn-filter" data-filter="Year 3" aria-pressed="false">3rd year</button>
+          <button type="button" class="btn btn-filter" data-filter="Year 2" aria-pressed="false">2nd year</button>
+          <button type="button" class="btn btn-filter" data-filter="AI/ML" aria-pressed="false">AI / ML</button>
+          <button type="button" class="btn btn-filter" data-filter="Web" aria-pressed="false">Web</button>
         </div>
 
         <!-- JS writes "Showing X of Y projects" here. aria-live makes screen readers announce it -->
@@ -428,13 +429,12 @@
               </li>
               <li class="list-group-item d-flex gap-3">
                 <i class="bi bi-trophy"></i>
-                <div><strong>RAD Hackathon, TU Dublin (2024)</strong><br>
-                </div>
+                <div><strong>RAD Hackathon, TU Dublin (2024)</strong></div>
               </li>
             </ul>
         </div>
       </div>
-              <!--  Certifications  -->
+              <!-- ===== Certifications: full-width grid under skills ===== -->
         <h3 class="h5 mt-5 mb-3">Certifications</h3>
         <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
           <div class="col">
@@ -542,6 +542,7 @@
                     <button type="submit" class="btn btn-accent px-4">
                       <i class="bi bi-send me-1"></i> Send message
                     </button>
+                    <small class="text-body-secondary d-block d-sm-inline ms-sm-2">Opens your email app with the message ready.</small>
                     <small id="charCount" class="text-body-secondary">0 / 500</small>
                   </div>
 
@@ -583,7 +584,7 @@
     &copy; 2026 Allen Antony
   </footer>
  
-  <!--  Contact modal -->
+  <!-- ===== Contact modal (opened by the "Quick contact" button) ===== -->
   <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
       <div class="modal-content">
@@ -608,7 +609,7 @@
 
         <div class="modal-footer">
           <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-          <a href="#contact" class="btn btn-accent" data-bs-dismiss="modal">Write a message</a>
+          <a href="#contact" class="btn btn-accent" id="writeMsgBtn">Write a message</a>
         </div>
 
       </div>

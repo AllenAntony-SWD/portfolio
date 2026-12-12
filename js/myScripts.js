@@ -37,16 +37,16 @@ const projects = [
   },
   {
     title: "FitGuide",
-    label: "Year 2 · Team coursework",
-    description: "Fitness-themed e-commerce website built as a team.",
-    tech: ["Python", "Django", "HTML", "CSS", "JS"],
+    label: "Year 2 · Team of 4 · 2025",
+    description: "Fitness e-commerce platform. I built wishlists that persist across sessions, plus product management and reviews, and split tasks across the team with a shared Git workflow.",
+    tech: ["Python", "Django", "JavaScript", "Git"],
     tags: ["Year 2", "Web"]
   },
   {
-    title: "E-commerce Website",
-    label: "Year 2 · Team coursework",
-    description: "Amazon-style online shop built as a team.",
-    tech: ["Python", "Django", "HTML", "CSS"],
+    title: "E-commerce Web Application",
+    label: "Year 2 · Individual · 2024",
+    description: "Django store with product search, user authentication and profiles, and separate admin and user dashboards.",
+    tech: ["Python", "Django", "JavaScript"],
     tags: ["Year 2", "Web"]
   }
 ];
@@ -97,8 +97,12 @@ filterButtons.forEach(function (button) {
     activeFilter = button.dataset.filter;
 
     // highlight only the clicked button
-    filterButtons.forEach(function (b) { b.classList.remove("active"); });
+    filterButtons.forEach(function (b) {
+      b.classList.remove("active");
+      b.setAttribute("aria-pressed", "false");   // tell screen readers it's off
+    });
     button.classList.add("active");
+    button.setAttribute("aria-pressed", "true");
 
     // redraw the grid with the new filter
     renderProjects();
@@ -108,6 +112,88 @@ filterButtons.forEach(function (button) {
 // Draw all projects once when the page first loads
 renderProjects();
 
+//  CONTACT FORM 
+const form = document.getElementById("contactForm");
+const message = document.getElementById("cfMessage");
+const counter = document.getElementById("charCount");
+
+// Live character counter: updates on every keystroke
+message.addEventListener("input", function () {
+  const length = message.value.length;
+  counter.textContent = `${length} / 500`;
+
+  // turn amber when close to the limit (warning before it's a problem)
+  if (length > 450) {
+    counter.classList.add("text-warning");
+  } else {
+    counter.classList.remove("text-warning");
+  }
+});
+
+// Check each field when the user leaves it (blur), not only on submit
+form.querySelectorAll("input, textarea").forEach(function (field) {
+  field.addEventListener("blur", function () {
+    if (field.value === "") return;   // don't nag about fields they haven't filled in yet
+
+    if (field.checkValidity()) {
+      field.classList.add("is-valid");
+      field.classList.remove("is-invalid");
+    } else {
+      field.classList.add("is-invalid");
+      field.classList.remove("is-valid");
+    }
+  });
+});
+
+// Check the whole form when "Send message" is clicked
+form.addEventListener("submit", function (event) {
+  // stop the browser's default action (reloading the page)
+  event.preventDefault();
+
+  // checkValidity() tests every field's rules: required, minlength, type="email"
+  if (!form.checkValidity()) {
+    form.classList.add("was-validated");          // Bootstrap: show red/green borders + error messages
+    form.querySelector(":invalid").focus();       // jump to the first problem field
+    return;                                       // stop here, don't send
+  }
+
+  // Valid: the site has no server, so open the visitor's email app with the message ready
+  const name = document.getElementById("cfName").value.trim();
+  const email = document.getElementById("cfEmail").value.trim();
+  const subject = encodeURIComponent(`Portfolio message from ${name}`);
+  const body = encodeURIComponent(`${message.value.trim()}\n\n${name}\n${email}`);
+  window.location.href = `mailto:allenantony200@gmail.com?subject=${subject}&body=${body}`;
+
+  // reset the form for next time
+  form.reset();
+  form.classList.remove("was-validated");
+  form.querySelectorAll(".is-valid, .is-invalid").forEach(function (f) {
+    f.classList.remove("is-valid", "is-invalid");
+  });
+  counter.textContent = "0 / 500";
+});
+
+
+//  COPY EMAIL (contact modal) 
+const copyBtn = document.getElementById("copyBtn");
+
+copyBtn.addEventListener("click", function () {
+  const email = document.getElementById("modalEmail").value;
+
+  navigator.clipboard.writeText(email);   // put the email on the clipboard
+
+  // feedback: the button itself says it worked
+  copyBtn.textContent = "Copied!";
+  copyBtn.classList.add("btn-success");
+
+  // change back after 2 seconds
+  setTimeout(function () {
+    copyBtn.textContent = "Copy";
+    copyBtn.classList.remove("btn-success");
+  }, 2000);
+});
+
+
 //  Close the mobile menu after a link is tapped 
 const navLinks = document.getElementById("navLinks");
 navLinks.querySelectorAll(".nav-link").forEach(function (link) {
@@ -116,4 +202,19 @@ navLinks.querySelectorAll(".nav-link").forEach(function (link) {
       bootstrap.Collapse.getOrCreateInstance(navLinks).hide();
     }
   });
+});
+
+
+
+//  "Write a message" in the modal 
+// Bootstrap's data-bs-dismiss blocks links, so: close the modal first,
+// then scroll to the contact form once it has finished closing.
+const contactModal = document.getElementById("contactModal");
+document.getElementById("writeMsgBtn").addEventListener("click", function (event) {
+  event.preventDefault();
+  contactModal.addEventListener("hidden.bs.modal", function () {
+    document.getElementById("contact").scrollIntoView();
+    document.getElementById("cfName").focus({ preventScroll: true });  // ready to type, without jumping the scroll
+  }, { once: true });                               // run this only once
+  bootstrap.Modal.getInstance(contactModal).hide();
 });
