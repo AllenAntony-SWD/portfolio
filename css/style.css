@@ -1,6 +1,4 @@
-/* ===== Colour variables =====
-   Defined once here, reused everywhere with var(--name).
-   Change one value and the whole site updates (consistency). */
+/*  Colour variables  */
 :root {
   --navy: #14213d;     /* headings, main brand colour */
   --accent: #c8452f;   /* ONLY for main action buttons, so they stand out (focal point) */
@@ -8,7 +6,7 @@
   --alt-bg: #f5f7fb;   /* light grey for every second section */
 }
 
-/* Fonts: Inter for reading, Space Grotesk for headings = clear visual hierarchy */
+/* Fonts: Inter for reading, Space Grotesk for headings*/
 body { font-family: "Inter", system-ui, sans-serif; color: #1c2333; line-height: 1.65; }
 h1, h2, h3, h4, .navbar-brand { font-family: "Space Grotesk", sans-serif; }
 

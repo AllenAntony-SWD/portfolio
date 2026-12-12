@@ -176,21 +176,34 @@ form.addEventListener("submit", function (event) {
 
 //  COPY EMAIL (contact modal) 
 const copyBtn = document.getElementById("copyBtn");
+const emailBox = document.getElementById("modalEmail");
 
-copyBtn.addEventListener("click", function () {
-  const email = document.getElementById("modalEmail").value;
-
-  navigator.clipboard.writeText(email);   // put the email on the clipboard
-
-  // feedback: the button itself says it worked
+// show "Copied!" for 2 seconds so the user knows it worked
+function showCopied() {
   copyBtn.textContent = "Copied!";
   copyBtn.classList.add("btn-success");
-
-  // change back after 2 seconds
   setTimeout(function () {
     copyBtn.textContent = "Copy";
     copyBtn.classList.remove("btn-success");
   }, 2000);
+}
+
+// backup method for browsers that block the modern clipboard API
+function copyWithSelect() {
+  emailBox.select();                 // highlight the email text
+  document.execCommand("copy");      // older copy command
+  showCopied();
+}
+
+copyBtn.addEventListener("click", function () {
+  if (navigator.clipboard && window.isSecureContext) {
+    // modern way: works on https sites like GitHub Pages
+    navigator.clipboard.writeText(emailBox.value)
+      .then(showCopied)
+      .catch(copyWithSelect);        // if it's refused, use the backup
+  } else {
+    copyWithSelect();
+  }
 });
 
 
@@ -216,5 +229,5 @@ document.getElementById("writeMsgBtn").addEventListener("click", function (event
     document.getElementById("contact").scrollIntoView();
     document.getElementById("cfName").focus({ preventScroll: true });  // ready to type, without jumping the scroll
   }, { once: true });                               // run this only once
-  bootstrap.Modal.getInstance(contactModal).hide();
+  bootstrap.Modal.getOrCreateInstance(contactModal).hide();
 });
