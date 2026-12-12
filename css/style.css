@@ -1,0 +1,215 @@
+/* ===== Colour variables =====
+   Defined once here, reused everywhere with var(--name).
+   Change one value and the whole site updates (consistency). */
+:root {
+  --navy: #14213d;     /* headings, main brand colour */
+  --accent: #c8452f;   /* ONLY for main action buttons, so they stand out (focal point) */
+  --teal: #0f766e;     /* small highlights */
+  --alt-bg: #f5f7fb;   /* light grey for every second section */
+}
+
+/* Fonts: Inter for reading, Space Grotesk for headings = clear visual hierarchy */
+body { font-family: "Inter", system-ui, sans-serif; color: #1c2333; line-height: 1.65; }
+h1, h2, h3, h4, .navbar-brand { font-family: "Space Grotesk", sans-serif; }
+
+/* Smooth scrolling when a nav link is clicked */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;   /* stop the fixed navbar covering section headings */
+}
+
+/* Space above and below every section */
+.section { padding: 5rem 0; }
+
+/* Alternate backgrounds so each section reads as a separate block (figure/ground) */
+.section-alt { background: var(--alt-bg); }
+
+/*  Hero  */
+.hero {
+  min-height: 100vh;
+  padding-top: 6rem;
+  /* soft white-to-grey fade so the hero feels like its own space */
+  background: linear-gradient(180deg, #fff, var(--alt-bg));
+}
+
+/* Small label above the name */
+.eyebrow {
+  color: var(--teal);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  font-size: .9rem;
+}
+
+.hero-photo {
+  width: min(300px, 60vw);   /* 300px max, but never wider than 60% of a small screen */
+  aspect-ratio: 1;           /* force a square so the circle isn't an oval */
+  object-fit: cover;         /* crop the photo to fill the square without stretching */
+  border: 6px solid #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .15);
+}
+
+/*  Buttons  */
+.btn-accent {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+}
+.btn-accent:hover,
+.btn-accent:focus {
+  background: #a9381f;   /* change on hover*/
+  color: #fff;
+}
+/*  About cards  */
+.fact-card {
+  display: flex;          /* icon and text side by side */
+  align-items: center;    /* vertically centred */
+  gap: 1rem;              /* space between icon and text */
+  padding: 1rem 1.25rem;
+  background: #fff;
+  border: 1px solid #e3e7ef;
+  border-radius: 12px;
+}
+.fact-card i { font-size: 1.6rem; color: var(--teal); }
+.fact-card small {
+  display: block;         /* puts the label on its own line above the value */
+  color: #5a6478;
+  text-transform: uppercase;
+  font-size: .75rem;
+  letter-spacing: .04em;
+}
+/*  Education  */
+.edu-icon {
+  font-size: 2rem;
+  color: #fff;
+  background: var(--navy);
+  width: 56px; height: 56px;
+  border-radius: 12px;
+  display: grid; place-items: center;   /* centres the icon in the square */
+  flex-shrink: 0;                       /* stops it getting squashed on small screens */
+}
+
+/* Open accordion year */
+.accordion-button:not(.collapsed) {
+  background: #e6f4f2;
+  color: var(--navy);
+  font-weight: 600;
+}
+/*  Experience timeline  */
+.timeline {
+  position: relative;     /* the line below is positioned relative to this box */
+  padding-left: 2rem;     /* room on the left for the line and dot */
+}
+
+/* The vertical line */
+.timeline::before {
+  content: "";            /* required for ::before to appear */
+  position: absolute;
+  left: 7px; top: 0; bottom: 0;   /* runs the full height of the timeline */
+  width: 2px;
+  background: #e3e7ef;
+}
+
+.timeline-item { position: relative; margin-bottom: 2rem; }
+
+/* The dot */
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -2rem; top: 1.5rem;       /* sits on the line, level with the job title */
+  width: 16px; height: 16px;
+  border-radius: 50%;             
+  background: var(--accent);
+}
+
+.company { color: var(--teal); font-weight: 600; }
+.date-badge { background: var(--alt-bg); color: var(--navy); border: 1px solid #e3e7ef; font-weight: 500; }
+.tech-badge { background: #e6f4f2; color: var(--teal); font-weight: 500; }
+
+/*  Projects  */
+.project-card {
+  transition: transform .2s ease, box-shadow .2s ease;   /* animate the hover change */
+}
+.project-card:hover {
+  transform: translateY(-4px);                    /* lifts slightly */
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .12);     /* deeper shadow = "raised" */
+}
+
+h1, h2, h3 { color: var(--navy); font-weight: 700; }
+
+
+.navbar .nav-link.active {
+  color: var(--accent) !important;  
+  font-weight: 600;
+}
+
+/* Numbered section headings: same style for every section (similarity) */
+.section-title { font-size: clamp(1.8rem, 3vw, 2.4rem); margin-bottom: 2rem; }
+.section-title span { font-size: .9rem; color: var(--accent); margin-right: .5rem; vertical-align: middle; }
+
+/* Softer, consistent card look everywhere */
+.card, .list-group-item { border: 1px solid #e3e7ef; border-radius: 14px; }
+.card { box-shadow: 0 6px 24px rgba(20, 33, 61, .08); }
+
+/*  Skills  */
+.skill-tabs .nav-link {
+  color: #5a6478;
+  border: 1px solid #e3e7ef;
+  border-radius: 999px;          /* fully rounded "pill" ends */
+  margin-right: .5rem;
+  margin-bottom: .5rem;
+}
+.skill-tabs .nav-link.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+
+.skill-chip {
+  display: inline-block;
+  padding: .5rem 1rem;
+  margin: 0 .4rem .5rem 0;
+  border: 1px solid #e3e7ef;
+  border-radius: 10px;
+  background: #fff;
+  cursor: help;                  /* "?" cursor = there's more info */
+  transition: border-color .15s, color .15s;
+}
+.skill-chip:hover,
+.skill-chip:focus { border-color: var(--teal); color: var(--teal); }
+
+.achievement-list .list-group-item { padding: 1rem 1.25rem; }
+.achievement-list i { font-size: 1.4rem; color: var(--accent); }
+
+/* Certifications */
+.cert-list .list-group-item { padding: .85rem 1.25rem; margin-bottom: .5rem; border-radius: 14px !important; }
+.cert-list .bi-patch-check-fill { color: var(--teal); font-size: 1.3rem; }
+.cert-list .list-group-item:hover { border-color: var(--teal); }
+
+/*  Contact  */
+.contact-list li { display: flex; gap: 1rem; align-items: flex-start; margin-bottom: 1.25rem; }
+.contact-list i {
+  width: 42px; height: 42px; flex-shrink: 0;
+  display: grid; place-items: center;
+  border-radius: 10px; background: #fff; border: 1px solid #e3e7ef;
+  color: var(--teal); font-size: 1.1rem;
+}
+.contact-list small { display: block; color: #5a6478; text-transform: uppercase; font-size: .75rem; }
+
+/*  Hobbies  */
+.hobby-icon {
+  width: 52px; height: 52px; border-radius: 50%;
+  display: grid; place-items: center; margin-bottom: 1rem;
+  background: var(--navy); color: #fff; font-size: 1.4rem;
+}
+/* Project filter buttons */
+.btn-filter {
+  border: 1px solid #e3e7ef;
+  background: #fff;
+  color: #5a6478;
+  border-radius: 999px;
+  font-weight: 500;
+}
+.btn-filter:hover { color: var(--navy); border-color: var(--navy); }
+
+/* The selected filter: navy */
+.btn-filter.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+.hobby-card { transition: transform .2s ease; }
+.hobby-card:hover { transform: translateY(-4px); }
